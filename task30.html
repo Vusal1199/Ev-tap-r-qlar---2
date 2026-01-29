@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 30</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    let date = prompt("Tarixi daxil edin (2009.12.19 formatında)");
+
+    let regex = /^\d{4}\.\d{2}\.\d{2}$/;
+    if (!regex.test(date)) {
+        alert("Yanlış dəyər daxil edilib");
+    } else {
+        let pars = date.split(".");
+        let year = pars[0];
+        let month = Number(pars[1]);
+        let day = pars[2];
+        let monthName = "";
+
+        switch (month) {
+            case 1:
+                monthName = "January";
+                break;
+            case 2:
+                monthName = "February";
+                break;
+            case 3:
+                monthName = "March";
+                break;
+            case 4:
+                monthName = "April";
+                break;
+            case 5:
+                monthName = "May";
+                break;
+            case 6:
+                monthName = "June";
+                break;
+            case 7:
+                monthName = "July";
+                break;
+            case 8:
+                monthName = "August";
+                break;
+            case 9:
+                monthName = "September";
+                break;
+            case 10:
+                monthName = "October";
+                break;
+            case 11:
+                monthName = "November";
+                break;
+            case 12:
+                monthName = "December";
+                break;
+        }
+
+        alert(day + " " + monthName + " " + year + "-cu il");
+    }
+
+</script>
+
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 37</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    let teref = Number(prompt("Kvadratın tərəfini daxil edin"));
+    let valid = !isNaN(teref) && teref > 0;
+
+    switch (valid) {
+        case true:
+            let p = 4 * teref;
+            let s = teref ** 2;
+            alert("Perimetri: " + p + "\nSahəsi: " + s);
+            break;
+        case false:
+            alert("Yanlış dəyər daxil edilib");
+            break;
+    }
+
+
+
+
+</script>
+
+</html>

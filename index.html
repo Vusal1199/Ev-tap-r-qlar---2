@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 24</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    //Məsələnin şərtində bir balaca dəyişiklər yaratdım
+    let userAge = Number(prompt("Yaşınızı daxil edin"))
+
+    // isNaN ilə daxil edilən dəyərin number tipində olub-olmadığı yoxlanılır
+    if (isNaN(userAge)) {
+        alert("Daxil etdiyinizin ədəd tipində olduğunu yoxlayın")
+    }
+
+    else if (userAge >= 18) {
+        alert("Sizin maşın sürməyə icazəniz var")
+    }
+
+    else {
+        alert("Sizin maşın sürməyə icazəniz yoxdur")
+    }
+</script>
+
+</html>

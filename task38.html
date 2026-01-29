@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 38</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    let bal = Number(prompt("Balınızı daxil edin"));
+
+    if (isNaN(bal)) {
+        alert("Daxil etdiyiniz dəyər number tipində olmalıdır");
+    } else {
+        switch (true) {
+            case (bal >= 90 && bal <= 100):
+                alert("Təbrik edirəm siz əlaçısınız");
+                break;
+            case (bal >= 75 && bal < 90):
+                alert("Siz yaxşı bal yığdınız, əlaçı olmaq şansınız yüksəkdir");
+                break;
+            case (bal >= 60 && bal < 75):
+                alert("Orta səviyyəli bal yığdınız, daha çox çalışmanız lazımdır");
+                break;
+            case (bal >= 0 && bal < 60):
+                alert("İmtahandan kəsildiniz, bir daha hazırlaşın");
+                break;
+            default:
+                alert("Daxil etdiyiniz ədəd yığılacaq bal aralığına aid deyil");
+        }
+    }
+
+</script>
+
+</html>

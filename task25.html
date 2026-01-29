@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 25</title>
+</head>
+
+<body>
+
+</body>
+
+<script>
+    let a = prompt("Birinci ədədi daxil edin")
+    let b = prompt("İkinci ədədi daxil edin")
+    let c = prompt("Üçüncü ədədi daxil edin")
+
+    if (a === b || a === c || b === c) {
+        alert("Üçüdə eyni ədəddir")
+    }
+
+    else if ((a > b && a < c) || (a > c && a < b)) {
+        alert("a ədədi -ortancıl ədəddir")
+    }
+
+    else if ((b > a && b < c) || (b > c && b < a)) {
+        alert("b ədədi -ortancıl ədəddir")
+    }
+
+    else {
+        alert("c ədədi -ortancıl ədəddir")
+    }
+</script>
+
+</html>
